@@ -1,0 +1,50 @@
+{
+  "backend": "simulator",
+  "request_count": 6400,
+  "adapters": 64,
+  "rate_rps": 120.0,
+  "output_tokens_per_request": 32,
+  "seed": 7,
+  "slots": 4,
+  "concurrency": 16,
+  "hot_groups": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      32,
+      33,
+      34,
+      35
+    ]
+  ],
+  "trace_sha256": "aec2c2599f108cde71fa01467b1bfe040acfbdae60b46797b72ff789f5a12c06",
+  "configurations": {
+    "stock": {
+      "policy": "stock",
+      "wait_ms": 0
+    },
+    "grouped": {
+      "policy": "grouped",
+      "wait_ms": 0
+    },
+    "fair-100ms": {
+      "policy": "fair",
+      "wait_ms": 100.0
+    },
+    "fair-500ms": {
+      "policy": "fair",
+      "wait_ms": 500.0
+    }
+  },
+  "started_utc": "2026-12-02T06:43:14.587339+00:00",
+  "python": "3.12.14",
+  "simulated_costs_ms": {
+    "load_ms": 20.0,
+    "prefill_ms": 6.0,
+    "token_ms": 2.0
+  }
+}

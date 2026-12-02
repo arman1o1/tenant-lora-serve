@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 765 395" role="img" aria-labelledby="title desc">
+<title id="title">Throughput and rare-tenant latency (simulator)</title>
+<desc id="desc">Higher requests per second and lower median rare-tenant p95 time to first token are better.</desc>
+<rect width="765" height="395" fill="white"/>
+<g font-family="system-ui,sans-serif" font-size="12" fill="#22354a">
+<text x="88" y="32" font-size="18" font-weight="bold">Throughput and rare-tenant latency · simulator</text>
+<path d="M88.00 66 V324 M88 324.00 H540" stroke="#dce3ea" fill="none"/>
+<text x="88.00" y="344" text-anchor="middle">0</text>
+<text x="80" y="328.00" text-anchor="end">0</text>
+<path d="M178.40 66 V324 M88 272.40 H540" stroke="#dce3ea" fill="none"/>
+<text x="178.40" y="344" text-anchor="middle">26.1</text>
+<text x="80" y="276.40" text-anchor="end">503</text>
+<path d="M268.80 66 V324 M88 220.80 H540" stroke="#dce3ea" fill="none"/>
+<text x="268.80" y="344" text-anchor="middle">52.3</text>
+<text x="80" y="224.80" text-anchor="end">1.01e+03</text>
+<path d="M359.20 66 V324 M88 169.20 H540" stroke="#dce3ea" fill="none"/>
+<text x="359.20" y="344" text-anchor="middle">78.4</text>
+<text x="80" y="173.20" text-anchor="end">1.51e+03</text>
+<path d="M449.60 66 V324 M88 117.60 H540" stroke="#dce3ea" fill="none"/>
+<text x="449.60" y="344" text-anchor="middle">105</text>
+<text x="80" y="121.60" text-anchor="end">2.01e+03</text>
+<path d="M540.00 66 V324 M88 66.00 H540" stroke="#dce3ea" fill="none"/>
+<text x="540.00" y="344" text-anchor="middle">131</text>
+<text x="80" y="70.00" text-anchor="end">2.52e+03</text>
+<text x="314.0" y="372" text-anchor="middle">Completed requests / second</text>
+<text transform="translate(17,195) rotate(-90)" text-anchor="middle">Median rare-tenant p95 TTFT (ms)</text>
+<circle cx="498.91" cy="251.79" r="5" fill="#0072b2" stroke="#0072b2" stroke-width="2"><title>stock: 119 req/s, 704 ms</title></circle>
+<circle cx="575" cy="71" r="5" fill="#0072b2"/>
+<text x="589" y="75">stock</text>
+<circle cx="497.15" cy="89.45" r="5" fill="#d55e00" stroke="#d55e00" stroke-width="2"><title>grouped: 118 req/s, 2.29e+03 ms</title></circle>
+<circle cx="575" cy="95" r="5" fill="#d55e00"/>
+<text x="589" y="99">grouped</text>
+<circle cx="498.80" cy="246.59" r="5" fill="#008348" stroke="#008348" stroke-width="2"><title>fair-100ms: 119 req/s, 755 ms</title></circle>
+<circle cx="575" cy="119" r="5" fill="#008348"/>
+<text x="589" y="123">fair-100ms</text>
+<circle cx="498.28" cy="244.53" r="5" fill="#a54a84" stroke="#a54a84" stroke-width="2"><title>fair-500ms: 119 req/s, 775 ms</title></circle>
+<circle cx="575" cy="143" r="5" fill="#a54a84"/>
+<text x="589" y="147">fair-500ms</text>
+</g></svg>

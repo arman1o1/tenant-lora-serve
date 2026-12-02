@@ -1,0 +1,4 @@
+# Linux, NVIDIA CUDA, Python 3.11. vLLM supplies its matching PyTorch build.
+vllm==0.11.0
+safetensors==0.6.2
+aiohttp>=3.11,<4

@@ -1,0 +1,5254 @@
+{
+  "metadata": {
+    "backend": "simulator",
+    "request_count": 6400,
+    "adapters": 64,
+    "rate_rps": 120.0,
+    "output_tokens_per_request": 32,
+    "seed": 7,
+    "slots": 4,
+    "concurrency": 16,
+    "hot_groups": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        32,
+        33,
+        34,
+        35
+      ]
+    ],
+    "trace_sha256": "aec2c2599f108cde71fa01467b1bfe040acfbdae60b46797b72ff789f5a12c06",
+    "configurations": {
+      "stock": {
+        "policy": "stock",
+        "wait_ms": 0
+      },
+      "grouped": {
+        "policy": "grouped",
+        "wait_ms": 0
+      },
+      "fair-100ms": {
+        "policy": "fair",
+        "wait_ms": 100.0
+      },
+      "fair-500ms": {
+        "policy": "fair",
+        "wait_ms": 500.0
+      }
+    },
+    "started_utc": "2026-12-02T06:43:14.587339+00:00",
+    "python": "3.12.14",
+    "simulated_costs_ms": {
+      "load_ms": 20.0,
+      "prefill_ms": 6.0,
+      "token_ms": 2.0
+    }
+  },
+  "policies": {
+    "stock": {
+      "expected_requests": 6400,
+      "observed_requests": 6400,
+      "completed": 6400,
+      "failed": 0,
+      "incomplete": 0,
+      "missing": 0,
+      "output_tokens": 204800,
+      "duration_s": 53.878662502281486,
+      "throughput_rps": 118.78542827095963,
+      "output_tokens_per_s": 3801.133704670708,
+      "p95_ttft_ms": 680.4182616713006,
+      "p95_admission_wait_ms": 0.0,
+      "rare_requests_completed": 2560,
+      "rare_p95_ttft_ms": 716.8919926761955,
+      "rare_tenants_sampled": 64,
+      "rare_tenant_median_p95_ttft_ms": 704.147888627007,
+      "per_tenant_phase": [
+        {
+          "phase": 0,
+          "adapter": 0,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 595.4215164497509
+        },
+        {
+          "phase": 0,
+          "adapter": 1,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 553.9461407217314
+        },
+        {
+          "phase": 0,
+          "adapter": 2,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 631.3118476908967
+        },
+        {
+          "phase": 0,
+          "adapter": 3,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 573.4545038696142
+        },
+        {
+          "phase": 0,
+          "adapter": 4,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 703.818821292105
+        },
+        {
+          "phase": 0,
+          "adapter": 5,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 734.77855577435
+        },
+        {
+          "phase": 0,
+          "adapter": 6,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 590.9334355769861
+        },
+        {
+          "phase": 0,
+          "adapter": 7,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 825.7133114058161
+        },
+        {
+          "phase": 0,
+          "adapter": 8,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 694.3754776637543
+        },
+        {
+          "phase": 0,
+          "adapter": 9,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 667.0293352592234
+        },
+        {
+          "phase": 0,
+          "adapter": 10,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 647.9583341418202
+        },
+        {
+          "phase": 0,
+          "adapter": 11,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 716.3391057244917
+        },
+        {
+          "phase": 0,
+          "adapter": 12,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 638.6882622404628
+        },
+        {
+          "phase": 0,
+          "adapter": 13,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 773.5564400240801
+        },
+        {
+          "phase": 0,
+          "adapter": 14,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 564.7820229343561
+        },
+        {
+          "phase": 0,
+          "adapter": 15,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 637.8690206736646
+        },
+        {
+          "phase": 0,
+          "adapter": 16,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 700.7166950013234
+        },
+        {
+          "phase": 0,
+          "adapter": 17,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 713.8890446325604
+        },
+        {
+          "phase": 0,
+          "adapter": 18,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 679.6457934499267
+        },
+        {
+          "phase": 0,
+          "adapter": 19,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 782.3420525170804
+        },
+        {
+          "phase": 0,
+          "adapter": 20,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 714.3319467077108
+        },
+        {
+          "phase": 0,
+          "adapter": 21,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 724.9362188057385
+        },
+        {
+          "phase": 0,
+          "adapter": 22,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 717.9272813954885
+        },
+        {
+          "phase": 0,
+          "adapter": 23,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 723.3617335259896
+        },
+        {
+          "phase": 0,
+          "adapter": 24,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 727.0874725733211
+        },
+        {
+          "phase": 0,
+          "adapter": 25,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 710.7522315669994
+        },
+        {
+          "phase": 0,
+          "adapter": 26,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 747.8380797062055
+        },
+        {
+          "phase": 0,
+          "adapter": 27,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 693.6305827845863
+        },
+        {
+          "phase": 0,
+          "adapter": 28,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 628.9290713680075
+        },
+        {
+          "phase": 0,
+          "adapter": 29,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 767.3482433208792
+        },
+        {
+          "phase": 0,
+          "adapter": 30,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 752.8123021695465
+        },
+        {
+          "phase": 0,
+          "adapter": 31,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 730.9151093525943
+        },
+        {
+          "phase": 0,
+          "adapter": 32,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 683.9268191775882
+        },
+        {
+          "phase": 0,
+          "adapter": 33,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 676.4395682270351
+        },
+        {
+          "phase": 0,
+          "adapter": 34,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 773.0531662574358
+        },
+        {
+          "phase": 0,
+          "adapter": 35,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 736.2413828579156
+        },
+        {
+          "phase": 0,
+          "adapter": 36,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 635.4459360554538
+        },
+        {
+          "phase": 0,
+          "adapter": 37,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 699.8904888564211
+        },
+        {
+          "phase": 0,
+          "adapter": 38,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 634.8088249715984
+        },
+        {
+          "phase": 0,
+          "adapter": 39,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 704.3600796303981
+        },
+        {
+          "phase": 0,
+          "adapter": 40,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 728.8132993011259
+        },
+        {
+          "phase": 0,
+          "adapter": 41,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 669.5845619422907
+        },
+        {
+          "phase": 0,
+          "adapter": 42,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 637.965094409421
+        },
+        {
+          "phase": 0,
+          "adapter": 43,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 631.543030747147
+        },
+        {
+          "phase": 0,
+          "adapter": 44,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 704.3648613761143
+        },
+        {
+          "phase": 0,
+          "adapter": 45,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 660.5618030276419
+        },
+        {
+          "phase": 0,
+          "adapter": 46,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 753.0403978180439
+        },
+        {
+          "phase": 0,
+          "adapter": 47,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 644.6985791473799
+        },
+        {
+          "phase": 0,
+          "adapter": 48,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 575.2863592325994
+        },
+        {
+          "phase": 0,
+          "adapter": 49,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 707.7113339304506
+        },
+        {
+          "phase": 0,
+          "adapter": 50,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 666.515361405176
+        },
+        {
+          "phase": 0,
+          "adapter": 51,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 740.0071543035574
+        },
+        {
+          "phase": 0,
+          "adapter": 52,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 718.9630984114701
+        },
+        {
+          "phase": 0,
+          "adapter": 53,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 645.5066756113301
+        },
+        {
+          "phase": 0,
+          "adapter": 54,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 698.628881852308
+        },
+        {
+          "phase": 0,
+          "adapter": 55,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 742.8389335323809
+        },
+        {
+          "phase": 0,
+          "adapter": 56,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 763.3800688784049
+        },
+        {
+          "phase": 0,
+          "adapter": 57,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 761.1382183814239
+        },
+        {
+          "phase": 0,
+          "adapter": 58,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 696.4538164417609
+        },
+        {
+          "phase": 0,
+          "adapter": 59,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 587.5094329709173
+        },
+        {
+          "phase": 0,
+          "adapter": 60,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 593.2125691126021
+        },
+        {
+          "phase": 0,
+          "adapter": 61,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 673.0360832237166
+        },
+        {
+          "phase": 0,
+          "adapter": 62,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 721.7902911294696
+        },
+        {
+          "phase": 0,
+          "adapter": 63,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 717.8768014626112
+        },
+        {
+          "phase": 1,
+          "adapter": 0,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 662.3761136207759
+        },
+        {
+          "phase": 1,
+          "adapter": 1,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 679.0079656559465
+        },
+        {
+          "phase": 1,
+          "adapter": 2,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 694.3564927295956
+        },
+        {
+          "phase": 1,
+          "adapter": 3,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 704.5505608266249
+        },
+        {
+          "phase": 1,
+          "adapter": 4,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 748.5017071390866
+        },
+        {
+          "phase": 1,
+          "adapter": 5,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 689.6755219580155
+        },
+        {
+          "phase": 1,
+          "adapter": 6,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 716.4629843904695
+        },
+        {
+          "phase": 1,
+          "adapter": 7,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 728.8427979137778
+        },
+        {
+          "phase": 1,
+          "adapter": 8,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 665.3445134247595
+        },
+        {
+          "phase": 1,
+          "adapter": 9,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 684.3296354118575
+        },
+        {
+          "phase": 1,
+          "adapter": 10,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 678.6046615463274
+        },
+        {
+          "phase": 1,
+          "adapter": 11,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 722.5092012764799
+        },
+        {
+          "phase": 1,
+          "adapter": 12,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 747.1613381719799
+        },
+        {
+          "phase": 1,
+          "adapter": 13,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 744.009915346338
+        },
+        {
+          "phase": 1,
+          "adapter": 14,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 722.1393950412967
+        },
+        {
+          "phase": 1,
+          "adapter": 15,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 669.089514002626
+        },
+        {
+          "phase": 1,
+          "adapter": 16,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 728.6356667665968
+        },
+        {
+          "phase": 1,
+          "adapter": 17,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 734.6644867134419
+        },
+        {
+          "phase": 1,
+          "adapter": 18,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 688.819058714369
+        },
+        {
+          "phase": 1,
+          "adapter": 19,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 672.1466264895862
+        },
+        {
+          "phase": 1,
+          "adapter": 20,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 703.3368766541898
+        },
+        {
+          "phase": 1,
+          "adapter": 21,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 689.0663032059238
+        },
+        {
+          "phase": 1,
+          "adapter": 22,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 678.8140876102625
+        },
+        {
+          "phase": 1,
+          "adapter": 23,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 728.7055780601877
+        },
+        {
+          "phase": 1,
+          "adapter": 24,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 693.0022400499511
+        },
+        {
+          "phase": 1,
+          "adapter": 25,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 754.2949538342727
+        },
+        {
+          "phase": 1,
+          "adapter": 26,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 663.8587194376014
+        },
+        {
+          "phase": 1,
+          "adapter": 27,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 797.1798225795319
+        },
+        {
+          "phase": 1,
+          "adapter": 28,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 693.9173619161593
+        },
+        {
+          "phase": 1,
+          "adapter": 29,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 703.5903666185986
+        },
+        {
+          "phase": 1,
+          "adapter": 30,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 693.3901779192674
+        },
+        {
+          "phase": 1,
+          "adapter": 31,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 695.5936737464945
+        },
+        {
+          "phase": 1,
+          "adapter": 32,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 592.0183638345043
+        },
+        {
+          "phase": 1,
+          "adapter": 33,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 658.1222480460274
+        },
+        {
+          "phase": 1,
+          "adapter": 34,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 637.8976196209478
+        },
+        {
+          "phase": 1,
+          "adapter": 35,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 634.1436451886038
+        },
+        {
+          "phase": 1,
+          "adapter": 36,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 652.9525433546733
+        },
+        {
+          "phase": 1,
+          "adapter": 37,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 648.7813744795349
+        },
+        {
+          "phase": 1,
+          "adapter": 38,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 682.29174102057
+        },
+        {
+          "phase": 1,
+          "adapter": 39,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 702.0023813285916
+        },
+        {
+          "phase": 1,
+          "adapter": 40,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 726.7926853752069
+        },
+        {
+          "phase": 1,
+          "adapter": 41,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 695.0682851755118
+        },
+        {
+          "phase": 1,
+          "adapter": 42,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 665.7215572882778
+        },
+        {
+          "phase": 1,
+          "adapter": 43,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 657.0924797749685
+        },
+        {
+          "phase": 1,
+          "adapter": 44,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 693.2727676660288
+        },
+        {
+          "phase": 1,
+          "adapter": 45,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 664.8918913722446
+        },
+        {
+          "phase": 1,
+          "adapter": 46,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 696.8186549719103
+        },
+        {
+          "phase": 1,
+          "adapter": 47,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 679.2635897685614
+        },
+        {
+          "phase": 1,
+          "adapter": 48,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 683.1796926649331
+        },
+        {
+          "phase": 1,
+          "adapter": 49,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 691.2094214768076
+        },
+        {
+          "phase": 1,
+          "adapter": 50,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 693.7375624981141
+        },
+        {
+          "phase": 1,
+          "adapter": 51,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 667.7202792104727
+        },
+        {
+          "phase": 1,
+          "adapter": 52,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 788.6665483800534
+        },
+        {
+          "phase": 1,
+          "adapter": 53,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 696.1601050753234
+        },
+        {
+          "phase": 1,
+          "adapter": 54,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 668.5047291292431
+        },
+        {
+          "phase": 1,
+          "adapter": 55,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 711.3151416745313
+        },
+        {
+          "phase": 1,
+          "adapter": 56,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 685.1477544471527
+        },
+        {
+          "phase": 1,
+          "adapter": 57,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 639.5918384771139
+        },
+        {
+          "phase": 1,
+          "adapter": 58,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 736.1162232888892
+        },
+        {
+          "phase": 1,
+          "adapter": 59,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 677.0111627770966
+        },
+        {
+          "phase": 1,
+          "adapter": 60,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 666.9050603221331
+        },
+        {
+          "phase": 1,
+          "adapter": 61,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 667.791069436782
+        },
+        {
+          "phase": 1,
+          "adapter": 62,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 722.7103092545731
+        },
+        {
+          "phase": 1,
+          "adapter": 63,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 681.8347851720064
+        }
+      ]
+    },
+    "grouped": {
+      "expected_requests": 6400,
+      "observed_requests": 6400,
+      "completed": 6400,
+      "failed": 0,
+      "incomplete": 0,
+      "missing": 0,
+      "output_tokens": 204800,
+      "duration_s": 54.110921606105066,
+      "throughput_rps": 118.27556822240336,
+      "output_tokens_per_s": 3784.8181831169077,
+      "p95_ttft_ms": 1706.3525311924532,
+      "p95_admission_wait_ms": 1680.3525311924532,
+      "rare_requests_completed": 2560,
+      "rare_p95_ttft_ms": 2553.0106471037216,
+      "rare_tenants_sampled": 64,
+      "rare_tenant_median_p95_ttft_ms": 2287.3024608742453,
+      "per_tenant_phase": [
+        {
+          "phase": 0,
+          "adapter": 0,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 176.75110511483217
+        },
+        {
+          "phase": 0,
+          "adapter": 1,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 193.73364397564364
+        },
+        {
+          "phase": 0,
+          "adapter": 2,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 216.4637733746714
+        },
+        {
+          "phase": 0,
+          "adapter": 3,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 171.35374315486115
+        },
+        {
+          "phase": 0,
+          "adapter": 4,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2519.8929531922695
+        },
+        {
+          "phase": 0,
+          "adapter": 5,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2269.6554366650726
+        },
+        {
+          "phase": 0,
+          "adapter": 6,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2291.3781419641964
+        },
+        {
+          "phase": 0,
+          "adapter": 7,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2135.6597731712336
+        },
+        {
+          "phase": 0,
+          "adapter": 8,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3061.9575418031754
+        },
+        {
+          "phase": 0,
+          "adapter": 9,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1955.6863214982513
+        },
+        {
+          "phase": 0,
+          "adapter": 10,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1557.8569177562867
+        },
+        {
+          "phase": 0,
+          "adapter": 11,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1095.5362729644557
+        },
+        {
+          "phase": 0,
+          "adapter": 12,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3113.46472173019
+        },
+        {
+          "phase": 0,
+          "adapter": 13,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1872.7557302849527
+        },
+        {
+          "phase": 0,
+          "adapter": 14,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2064.819531839041
+        },
+        {
+          "phase": 0,
+          "adapter": 15,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1895.0935086103536
+        },
+        {
+          "phase": 0,
+          "adapter": 16,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1944.3436168880835
+        },
+        {
+          "phase": 0,
+          "adapter": 17,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1689.4511823351131
+        },
+        {
+          "phase": 0,
+          "adapter": 18,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1790.02020603444
+        },
+        {
+          "phase": 0,
+          "adapter": 19,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1751.9136668163574
+        },
+        {
+          "phase": 0,
+          "adapter": 20,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1856.8619664339149
+        },
+        {
+          "phase": 0,
+          "adapter": 21,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2002.7425172639169
+        },
+        {
+          "phase": 0,
+          "adapter": 22,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1996.9385788709442
+        },
+        {
+          "phase": 0,
+          "adapter": 23,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2466.011205820563
+        },
+        {
+          "phase": 0,
+          "adapter": 24,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1486.9712946329782
+        },
+        {
+          "phase": 0,
+          "adapter": 25,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1634.954965123521
+        },
+        {
+          "phase": 0,
+          "adapter": 26,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1939.639062661765
+        },
+        {
+          "phase": 0,
+          "adapter": 27,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 3041.949721956633
+        },
+        {
+          "phase": 0,
+          "adapter": 28,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2662.923163986685
+        },
+        {
+          "phase": 0,
+          "adapter": 29,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1959.3096803063436
+        },
+        {
+          "phase": 0,
+          "adapter": 30,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2789.5345779123054
+        },
+        {
+          "phase": 0,
+          "adapter": 31,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2466.555880489872
+        },
+        {
+          "phase": 0,
+          "adapter": 32,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2768.7920006041095
+        },
+        {
+          "phase": 0,
+          "adapter": 33,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1447.8429859816406
+        },
+        {
+          "phase": 0,
+          "adapter": 34,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1975.6725100219774
+        },
+        {
+          "phase": 0,
+          "adapter": 35,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1185.422513782467
+        },
+        {
+          "phase": 0,
+          "adapter": 36,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2747.727851291037
+        },
+        {
+          "phase": 0,
+          "adapter": 37,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2707.6063258343092
+        },
+        {
+          "phase": 0,
+          "adapter": 38,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 4189.065907683504
+        },
+        {
+          "phase": 0,
+          "adapter": 39,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2674.3371625572872
+        },
+        {
+          "phase": 0,
+          "adapter": 40,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1413.1107858630512
+        },
+        {
+          "phase": 0,
+          "adapter": 41,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1754.5534404408318
+        },
+        {
+          "phase": 0,
+          "adapter": 42,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1906.4945078881974
+        },
+        {
+          "phase": 0,
+          "adapter": 43,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1482.034482999425
+        },
+        {
+          "phase": 0,
+          "adapter": 44,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2822.4512431013864
+        },
+        {
+          "phase": 0,
+          "adapter": 45,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1677.8462455119043
+        },
+        {
+          "phase": 0,
+          "adapter": 46,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2774.749312365255
+        },
+        {
+          "phase": 0,
+          "adapter": 47,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2039.7219368003734
+        },
+        {
+          "phase": 0,
+          "adapter": 48,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1437.7722753770827
+        },
+        {
+          "phase": 0,
+          "adapter": 49,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1482.5982871366605
+        },
+        {
+          "phase": 0,
+          "adapter": 50,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1869.7929387002087
+        },
+        {
+          "phase": 0,
+          "adapter": 51,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3846.205075118136
+        },
+        {
+          "phase": 0,
+          "adapter": 52,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2248.1198054263223
+        },
+        {
+          "phase": 0,
+          "adapter": 53,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1581.4337449319319
+        },
+        {
+          "phase": 0,
+          "adapter": 54,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2648.4304551069617
+        },
+        {
+          "phase": 0,
+          "adapter": 55,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2160.625510624377
+        },
+        {
+          "phase": 0,
+          "adapter": 56,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1703.5453834110613
+        },
+        {
+          "phase": 0,
+          "adapter": 57,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3006.0685600197576
+        },
+        {
+          "phase": 0,
+          "adapter": 58,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2097.742201947525
+        },
+        {
+          "phase": 0,
+          "adapter": 59,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1369.841378872301
+        },
+        {
+          "phase": 0,
+          "adapter": 60,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2376.8769686704654
+        },
+        {
+          "phase": 0,
+          "adapter": 61,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2812.6128573934257
+        },
+        {
+          "phase": 0,
+          "adapter": 62,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2184.5262240667
+        },
+        {
+          "phase": 0,
+          "adapter": 63,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2203.642668068421
+        },
+        {
+          "phase": 1,
+          "adapter": 0,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3224.429329647435
+        },
+        {
+          "phase": 1,
+          "adapter": 1,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1872.1528078408446
+        },
+        {
+          "phase": 1,
+          "adapter": 2,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2574.8170177534485
+        },
+        {
+          "phase": 1,
+          "adapter": 3,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2333.696662979728
+        },
+        {
+          "phase": 1,
+          "adapter": 4,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1987.1533112321595
+        },
+        {
+          "phase": 1,
+          "adapter": 5,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2474.189793690355
+        },
+        {
+          "phase": 1,
+          "adapter": 6,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2552.021238192712
+        },
+        {
+          "phase": 1,
+          "adapter": 7,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2549.841774622757
+        },
+        {
+          "phase": 1,
+          "adapter": 8,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1884.4550194921867
+        },
+        {
+          "phase": 1,
+          "adapter": 9,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1669.1068470758473
+        },
+        {
+          "phase": 1,
+          "adapter": 10,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1992.4836262749886
+        },
+        {
+          "phase": 1,
+          "adapter": 11,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1823.6308799577455
+        },
+        {
+          "phase": 1,
+          "adapter": 12,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2158.870250280197
+        },
+        {
+          "phase": 1,
+          "adapter": 13,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2066.0240884223094
+        },
+        {
+          "phase": 1,
+          "adapter": 14,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2759.8525516652335
+        },
+        {
+          "phase": 1,
+          "adapter": 15,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1982.0198556409596
+        },
+        {
+          "phase": 1,
+          "adapter": 16,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2026.2862259466492
+        },
+        {
+          "phase": 1,
+          "adapter": 17,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3245.839062590123
+        },
+        {
+          "phase": 1,
+          "adapter": 18,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3166.0913058963197
+        },
+        {
+          "phase": 1,
+          "adapter": 19,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2204.7185587853965
+        },
+        {
+          "phase": 1,
+          "adapter": 20,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2874.961495883632
+        },
+        {
+          "phase": 1,
+          "adapter": 21,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3032.6520836444615
+        },
+        {
+          "phase": 1,
+          "adapter": 22,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1931.4901119122733
+        },
+        {
+          "phase": 1,
+          "adapter": 23,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2767.0629660363884
+        },
+        {
+          "phase": 1,
+          "adapter": 24,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2016.6953689796064
+        },
+        {
+          "phase": 1,
+          "adapter": 25,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2554.8217320071344
+        },
+        {
+          "phase": 1,
+          "adapter": 26,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2148.843943711807
+        },
+        {
+          "phase": 1,
+          "adapter": 27,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1714.407950918474
+        },
+        {
+          "phase": 1,
+          "adapter": 28,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2814.321319237919
+        },
+        {
+          "phase": 1,
+          "adapter": 29,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2798.863897716743
+        },
+        {
+          "phase": 1,
+          "adapter": 30,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3018.977263428893
+        },
+        {
+          "phase": 1,
+          "adapter": 31,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3051.5865969225415
+        },
+        {
+          "phase": 1,
+          "adapter": 32,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 220.69554461235384
+        },
+        {
+          "phase": 1,
+          "adapter": 33,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 189.52831460402012
+        },
+        {
+          "phase": 1,
+          "adapter": 34,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 197.96653340326156
+        },
+        {
+          "phase": 1,
+          "adapter": 35,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 185.0514230043409
+        },
+        {
+          "phase": 1,
+          "adapter": 36,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2813.709954948008
+        },
+        {
+          "phase": 1,
+          "adapter": 37,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1782.5121215829058
+        },
+        {
+          "phase": 1,
+          "adapter": 38,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2436.8833902534243
+        },
+        {
+          "phase": 1,
+          "adapter": 39,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2219.06775271926
+        },
+        {
+          "phase": 1,
+          "adapter": 40,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2598.890060857353
+        },
+        {
+          "phase": 1,
+          "adapter": 41,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2190.73428456243
+        },
+        {
+          "phase": 1,
+          "adapter": 42,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2330.30501729581
+        },
+        {
+          "phase": 1,
+          "adapter": 43,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1989.6979353964343
+        },
+        {
+          "phase": 1,
+          "adapter": 44,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1594.1678594669065
+        },
+        {
+          "phase": 1,
+          "adapter": 45,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1917.2553853261343
+        },
+        {
+          "phase": 1,
+          "adapter": 46,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2219.9303267124924
+        },
+        {
+          "phase": 1,
+          "adapter": 47,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2407.917546309982
+        },
+        {
+          "phase": 1,
+          "adapter": 48,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1651.8194066471406
+        },
+        {
+          "phase": 1,
+          "adapter": 49,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1822.490247671456
+        },
+        {
+          "phase": 1,
+          "adapter": 50,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1508.6990963274147
+        },
+        {
+          "phase": 1,
+          "adapter": 51,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 3462.264693944533
+        },
+        {
+          "phase": 1,
+          "adapter": 52,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1924.736551200218
+        },
+        {
+          "phase": 1,
+          "adapter": 53,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2106.8428230285062
+        },
+        {
+          "phase": 1,
+          "adapter": 54,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 1933.5330628276424
+        },
+        {
+          "phase": 1,
+          "adapter": 55,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2275.4153265248824
+        },
+        {
+          "phase": 1,
+          "adapter": 56,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3390.1796436721634
+        },
+        {
+          "phase": 1,
+          "adapter": 57,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2418.517219423593
+        },
+        {
+          "phase": 1,
+          "adapter": 58,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2299.189595223608
+        },
+        {
+          "phase": 1,
+          "adapter": 59,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 2254.5566071854846
+        },
+        {
+          "phase": 1,
+          "adapter": 60,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 2354.8274891078327
+        },
+        {
+          "phase": 1,
+          "adapter": 61,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 1616.9387778038435
+        },
+        {
+          "phase": 1,
+          "adapter": 62,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 3125.179789003705
+        },
+        {
+          "phase": 1,
+          "adapter": 63,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 3333.171536127804
+        }
+      ]
+    },
+    "fair-100ms": {
+      "expected_requests": 6400,
+      "observed_requests": 6400,
+      "completed": 6400,
+      "failed": 0,
+      "incomplete": 0,
+      "missing": 0,
+      "output_tokens": 204800,
+      "duration_s": 53.89233121950274,
+      "throughput_rps": 118.75530071120667,
+      "output_tokens_per_s": 3800.1696227586135,
+      "p95_ttft_ms": 716.5780929558896,
+      "p95_admission_wait_ms": 688.7597027318407,
+      "rare_requests_completed": 2560,
+      "rare_p95_ttft_ms": 767.0958219657405,
+      "rare_tenants_sampled": 64,
+      "rare_tenant_median_p95_ttft_ms": 754.883949697748,
+      "per_tenant_phase": [
+        {
+          "phase": 0,
+          "adapter": 0,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 597.9332431021794
+        },
+        {
+          "phase": 0,
+          "adapter": 1,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 614.4844299130782
+        },
+        {
+          "phase": 0,
+          "adapter": 2,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 626.4907242009722
+        },
+        {
+          "phase": 0,
+          "adapter": 3,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 610.3625853408448
+        },
+        {
+          "phase": 0,
+          "adapter": 4,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 754.2003449814674
+        },
+        {
+          "phase": 0,
+          "adapter": 5,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 831.8760384278685
+        },
+        {
+          "phase": 0,
+          "adapter": 6,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 644.6891066024473
+        },
+        {
+          "phase": 0,
+          "adapter": 7,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 858.7204652901091
+        },
+        {
+          "phase": 0,
+          "adapter": 8,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 771.4729603172727
+        },
+        {
+          "phase": 0,
+          "adapter": 9,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 669.5675252747751
+        },
+        {
+          "phase": 0,
+          "adapter": 10,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 679.0783090690129
+        },
+        {
+          "phase": 0,
+          "adapter": 11,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 735.656432241838
+        },
+        {
+          "phase": 0,
+          "adapter": 12,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 683.3960815652717
+        },
+        {
+          "phase": 0,
+          "adapter": 13,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 792.8737665414264
+        },
+        {
+          "phase": 0,
+          "adapter": 14,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 622.6154214220041
+        },
+        {
+          "phase": 0,
+          "adapter": 15,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 647.6859793327949
+        },
+        {
+          "phase": 0,
+          "adapter": 16,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 752.8447899837138
+        },
+        {
+          "phase": 0,
+          "adapter": 17,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 687.81393043143
+        },
+        {
+          "phase": 0,
+          "adapter": 18,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 682.1839834654784
+        },
+        {
+          "phase": 0,
+          "adapter": 19,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 793.6593790344268
+        },
+        {
+          "phase": 0,
+          "adapter": 20,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 671.0850151859267
+        },
+        {
+          "phase": 0,
+          "adapter": 21,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 676.0559620053809
+        },
+        {
+          "phase": 0,
+          "adapter": 22,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 681.9150701734288
+        },
+        {
+          "phase": 0,
+          "adapter": 23,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 770.5137170079106
+        },
+        {
+          "phase": 0,
+          "adapter": 24,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 800.0946264576141
+        },
+        {
+          "phase": 0,
+          "adapter": 25,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 730.0695580843458
+        },
+        {
+          "phase": 0,
+          "adapter": 26,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 660.4782471222352
+        },
+        {
+          "phase": 0,
+          "adapter": 27,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 647.4135301121532
+        },
+        {
+          "phase": 0,
+          "adapter": 28,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 685.9130501547043
+        },
+        {
+          "phase": 0,
+          "adapter": 29,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 807.6084575927016
+        },
+        {
+          "phase": 0,
+          "adapter": 30,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 775.0910003016852
+        },
+        {
+          "phase": 0,
+          "adapter": 31,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 782.7720077991689
+        },
+        {
+          "phase": 0,
+          "adapter": 32,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 748.4310576728803
+        },
+        {
+          "phase": 0,
+          "adapter": 33,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 719.6828262138606
+        },
+        {
+          "phase": 0,
+          "adapter": 34,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 784.368250501615
+        },
+        {
+          "phase": 0,
+          "adapter": 35,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 811.8208879404265
+        },
+        {
+          "phase": 0,
+          "adapter": 36,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 700.0773435687443
+        },
+        {
+          "phase": 0,
+          "adapter": 37,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 771.0221772969562
+        },
+        {
+          "phase": 0,
+          "adapter": 38,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 667.4242066271181
+        },
+        {
+          "phase": 0,
+          "adapter": 39,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 723.9915363356013
+        },
+        {
+          "phase": 0,
+          "adapter": 40,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 744.1896406229935
+        },
+        {
+          "phase": 0,
+          "adapter": 41,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 679.2293853810061
+        },
+        {
+          "phase": 0,
+          "adapter": 42,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 708.2352873316922
+        },
+        {
+          "phase": 0,
+          "adapter": 43,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 700.1650078728017
+        },
+        {
+          "phase": 0,
+          "adapter": 44,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 682.2625971946982
+        },
+        {
+          "phase": 0,
+          "adapter": 45,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 660.3647925125606
+        },
+        {
+          "phase": 0,
+          "adapter": 46,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 764.3577243353902
+        },
+        {
+          "phase": 0,
+          "adapter": 47,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 708.8495262770448
+        },
+        {
+          "phase": 0,
+          "adapter": 48,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 603.308549269721
+        },
+        {
+          "phase": 0,
+          "adapter": 49,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 769.8431787007103
+        },
+        {
+          "phase": 0,
+          "adapter": 50,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 770.7935947804945
+        },
+        {
+          "phase": 0,
+          "adapter": 51,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 794.1947096193435
+        },
+        {
+          "phase": 0,
+          "adapter": 52,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 639.6855931979007
+        },
+        {
+          "phase": 0,
+          "adapter": 53,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 661.6112134292125
+        },
+        {
+          "phase": 0,
+          "adapter": 54,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 774.7205790439293
+        },
+        {
+          "phase": 0,
+          "adapter": 55,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 730.6248549344782
+        },
+        {
+          "phase": 0,
+          "adapter": 56,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 844.6276671082906
+        },
+        {
+          "phase": 0,
+          "adapter": 57,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 772.4555448987703
+        },
+        {
+          "phase": 0,
+          "adapter": 58,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 662.8308903829547
+        },
+        {
+          "phase": 0,
+          "adapter": 59,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 673.2489318196331
+        },
+        {
+          "phase": 0,
+          "adapter": 60,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 631.0354462711475
+        },
+        {
+          "phase": 0,
+          "adapter": 61,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 661.6750150809239
+        },
+        {
+          "phase": 0,
+          "adapter": 62,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 739.5921754406481
+        },
+        {
+          "phase": 0,
+          "adapter": 63,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 801.4811035894254
+        },
+        {
+          "phase": 1,
+          "adapter": 0,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 709.9705957313345
+        },
+        {
+          "phase": 1,
+          "adapter": 1,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 719.8523569868521
+        },
+        {
+          "phase": 1,
+          "adapter": 2,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 774.9056938585854
+        },
+        {
+          "phase": 1,
+          "adapter": 3,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 764.9660904676712
+        },
+        {
+          "phase": 1,
+          "adapter": 4,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 781.7605280860553
+        },
+        {
+          "phase": 1,
+          "adapter": 5,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 740.2709204170751
+        },
+        {
+          "phase": 1,
+          "adapter": 6,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 726.9057371377567
+        },
+        {
+          "phase": 1,
+          "adapter": 7,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 724.3052741143038
+        },
+        {
+          "phase": 1,
+          "adapter": 8,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 682.9924116755574
+        },
+        {
+          "phase": 1,
+          "adapter": 9,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 722.2983668479174
+        },
+        {
+          "phase": 1,
+          "adapter": 10,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 699.4857135937418
+        },
+        {
+          "phase": 1,
+          "adapter": 11,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 721.1680032680852
+        },
+        {
+          "phase": 1,
+          "adapter": 12,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 784.4852590186056
+        },
+        {
+          "phase": 1,
+          "adapter": 13,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 764.1980094493665
+        },
+        {
+          "phase": 1,
+          "adapter": 14,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 759.2487072605436
+        },
+        {
+          "phase": 1,
+          "adapter": 15,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 670.8312247617141
+        },
+        {
+          "phase": 1,
+          "adapter": 16,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 675.6942417809369
+        },
+        {
+          "phase": 1,
+          "adapter": 17,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 708.1295848744703
+        },
+        {
+          "phase": 1,
+          "adapter": 18,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 722.9402329624936
+        },
+        {
+          "phase": 1,
+          "adapter": 19,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 744.3120007880207
+        },
+        {
+          "phase": 1,
+          "adapter": 20,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 767.7284271847457
+        },
+        {
+          "phase": 1,
+          "adapter": 21,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 787.1350188809665
+        },
+        {
+          "phase": 1,
+          "adapter": 22,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 719.5429492449548
+        },
+        {
+          "phase": 1,
+          "adapter": 23,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 765.8361701372705
+        },
+        {
+          "phase": 1,
+          "adapter": 24,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 783.618984422581
+        },
+        {
+          "phase": 1,
+          "adapter": 25,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 751.2175605858938
+        },
+        {
+          "phase": 1,
+          "adapter": 26,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 700.1939422310606
+        },
+        {
+          "phase": 1,
+          "adapter": 27,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 790.4386435265005
+        },
+        {
+          "phase": 1,
+          "adapter": 28,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 712.7228856783186
+        },
+        {
+          "phase": 1,
+          "adapter": 29,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 735.1772902536759
+        },
+        {
+          "phase": 1,
+          "adapter": 30,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 700.576227771242
+        },
+        {
+          "phase": 1,
+          "adapter": 31,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 753.5337656395022
+        },
+        {
+          "phase": 1,
+          "adapter": 32,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 643.3736690272126
+        },
+        {
+          "phase": 1,
+          "adapter": 33,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 668.4843972529561
+        },
+        {
+          "phase": 1,
+          "adapter": 34,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 700.6089265197224
+        },
+        {
+          "phase": 1,
+          "adapter": 35,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 639.9035773392898
+        },
+        {
+          "phase": 1,
+          "adapter": 36,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 769.0763554648729
+        },
+        {
+          "phase": 1,
+          "adapter": 37,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 701.8198012271605
+        },
+        {
+          "phase": 1,
+          "adapter": 38,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 791.7686137489727
+        },
+        {
+          "phase": 1,
+          "adapter": 39,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 726.8609765011206
+        },
+        {
+          "phase": 1,
+          "adapter": 40,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 732.5825891715795
+        },
+        {
+          "phase": 1,
+          "adapter": 41,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 762.2714580325191
+        },
+        {
+          "phase": 1,
+          "adapter": 42,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 799.2462163668024
+        },
+        {
+          "phase": 1,
+          "adapter": 43,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 679.9989328217707
+        },
+        {
+          "phase": 1,
+          "adapter": 44,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 740.8516348631092
+        },
+        {
+          "phase": 1,
+          "adapter": 45,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 737.6515941040852
+        },
+        {
+          "phase": 1,
+          "adapter": 46,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 773.406850789499
+        },
+        {
+          "phase": 1,
+          "adapter": 47,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 756.9004056669364
+        },
+        {
+          "phase": 1,
+          "adapter": 48,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 731.9085542996254
+        },
+        {
+          "phase": 1,
+          "adapter": 49,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 770.9159251099773
+        },
+        {
+          "phase": 1,
+          "adapter": 50,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 775.0319966406532
+        },
+        {
+          "phase": 1,
+          "adapter": 51,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 702.3220149073168
+        },
+        {
+          "phase": 1,
+          "adapter": 52,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 752.8436998083926
+        },
+        {
+          "phase": 1,
+          "adapter": 53,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 722.281279323448
+        },
+        {
+          "phase": 1,
+          "adapter": 54,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 701.2644318610837
+        },
+        {
+          "phase": 1,
+          "adapter": 55,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 767.0958219657405
+        },
+        {
+          "phase": 1,
+          "adapter": 56,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 719.742636300376
+        },
+        {
+          "phase": 1,
+          "adapter": 57,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 696.4855869930616
+        },
+        {
+          "phase": 1,
+          "adapter": 58,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 824.1333513507925
+        },
+        {
+          "phase": 1,
+          "adapter": 59,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 678.1001331205771
+        },
+        {
+          "phase": 1,
+          "adapter": 60,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 754.3495881852068
+        },
+        {
+          "phase": 1,
+          "adapter": 61,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 754.7597027318407
+        },
+        {
+          "phase": 1,
+          "adapter": 62,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 733.8990155394931
+        },
+        {
+          "phase": 1,
+          "adapter": 63,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 734.7843309648597
+        }
+      ]
+    },
+    "fair-500ms": {
+      "expected_requests": 6400,
+      "observed_requests": 6400,
+      "completed": 6400,
+      "failed": 0,
+      "incomplete": 0,
+      "missing": 0,
+      "output_tokens": 204800,
+      "duration_s": 53.961084267247884,
+      "throughput_rps": 118.60399187502115,
+      "output_tokens_per_s": 3795.327740000677,
+      "p95_ttft_ms": 732.3668642393241,
+      "p95_admission_wait_ms": 703.6323446690803,
+      "rare_requests_completed": 2560,
+      "rare_p95_ttft_ms": 779.7278630306828,
+      "rare_tenants_sampled": 64,
+      "rare_tenant_median_p95_ttft_ms": 775.0383307104703,
+      "per_tenant_phase": [
+        {
+          "phase": 0,
+          "adapter": 0,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 613.9440367736424
+        },
+        {
+          "phase": 0,
+          "adapter": 1,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 618.8445109361819
+        },
+        {
+          "phase": 0,
+          "adapter": 2,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 660.0711738766549
+        },
+        {
+          "phase": 0,
+          "adapter": 3,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 616.2060386865724
+        },
+        {
+          "phase": 0,
+          "adapter": 4,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 751.8656695088794
+        },
+        {
+          "phase": 0,
+          "adapter": 5,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 772.6099876359967
+        },
+        {
+          "phase": 0,
+          "adapter": 6,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 683.5251206034736
+        },
+        {
+          "phase": 0,
+          "adapter": 7,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 877.0535639021346
+        },
+        {
+          "phase": 0,
+          "adapter": 8,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 715.6977675976923
+        },
+        {
+          "phase": 0,
+          "adapter": 9,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 700.6532364816812
+        },
+        {
+          "phase": 0,
+          "adapter": 10,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 704.6016146853135
+        },
+        {
+          "phase": 0,
+          "adapter": 11,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 751.3862020562101
+        },
+        {
+          "phase": 0,
+          "adapter": 12,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 680.8350224065543
+        },
+        {
+          "phase": 0,
+          "adapter": 13,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 767.9913241888025
+        },
+        {
+          "phase": 0,
+          "adapter": 14,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 721.4514354230305
+        },
+        {
+          "phase": 0,
+          "adapter": 15,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 694.5219933338212
+        },
+        {
+          "phase": 0,
+          "adapter": 16,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 779.6808039847401
+        },
+        {
+          "phase": 0,
+          "adapter": 17,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 730.4381180999662
+        },
+        {
+          "phase": 0,
+          "adapter": 18,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 716.9753148756572
+        },
+        {
+          "phase": 0,
+          "adapter": 19,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 788.7769366818029
+        },
+        {
+          "phase": 0,
+          "adapter": 20,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 693.4133632586845
+        },
+        {
+          "phase": 0,
+          "adapter": 21,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 727.0669777136354
+        },
+        {
+          "phase": 0,
+          "adapter": 22,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 683.3531551927954
+        },
+        {
+          "phase": 0,
+          "adapter": 23,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 792.0915920972511
+        },
+        {
+          "phase": 0,
+          "adapter": 24,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 826.4277250696396
+        },
+        {
+          "phase": 0,
+          "adapter": 25,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 718.6518785261669
+        },
+        {
+          "phase": 0,
+          "adapter": 26,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 757.4969895469912
+        },
+        {
+          "phase": 0,
+          "adapter": 27,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 774.2495441131796
+        },
+        {
+          "phase": 0,
+          "adapter": 28,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 699.3817401290944
+        },
+        {
+          "phase": 0,
+          "adapter": 29,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 782.7260152400777
+        },
+        {
+          "phase": 0,
+          "adapter": 30,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 826.584170892269
+        },
+        {
+          "phase": 0,
+          "adapter": 31,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 721.3585173480424
+        },
+        {
+          "phase": 0,
+          "adapter": 32,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 775.2670716739067
+        },
+        {
+          "phase": 0,
+          "adapter": 33,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 735.7887075621038
+        },
+        {
+          "phase": 0,
+          "adapter": 34,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 756.5737176669099
+        },
+        {
+          "phase": 0,
+          "adapter": 35,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 768.2664403825584
+        },
+        {
+          "phase": 0,
+          "adapter": 36,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 726.9133575697706
+        },
+        {
+          "phase": 0,
+          "adapter": 37,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 782.6778882784201
+        },
+        {
+          "phase": 0,
+          "adapter": 38,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 698.548498638902
+        },
+        {
+          "phase": 0,
+          "adapter": 39,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 735.0686353272722
+        },
+        {
+          "phase": 0,
+          "adapter": 40,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 765.4151613188751
+        },
+        {
+          "phase": 0,
+          "adapter": 41,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 678.0653993820324
+        },
+        {
+          "phase": 0,
+          "adapter": 42,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 735.4907200351736
+        },
+        {
+          "phase": 0,
+          "adapter": 43,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 697.2826953951626
+        },
+        {
+          "phase": 0,
+          "adapter": 44,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 696.1039870702589
+        },
+        {
+          "phase": 0,
+          "adapter": 45,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 708.6629264539351
+        },
+        {
+          "phase": 0,
+          "adapter": 46,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 699.4752819827663
+        },
+        {
+          "phase": 0,
+          "adapter": 47,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 700.2353634949723
+        },
+        {
+          "phase": 0,
+          "adapter": 48,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 649.3090896811791
+        },
+        {
+          "phase": 0,
+          "adapter": 49,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 704.9607363480864
+        },
+        {
+          "phase": 0,
+          "adapter": 50,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 765.9111524278705
+        },
+        {
+          "phase": 0,
+          "adapter": 51,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 729.3122672667196
+        },
+        {
+          "phase": 0,
+          "adapter": 52,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 693.1245340391833
+        },
+        {
+          "phase": 0,
+          "adapter": 53,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 661.7714686164254
+        },
+        {
+          "phase": 0,
+          "adapter": 54,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 709.8381366913054
+        },
+        {
+          "phase": 0,
+          "adapter": 55,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 842.1791860286994
+        },
+        {
+          "phase": 0,
+          "adapter": 56,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 856.1208376988743
+        },
+        {
+          "phase": 0,
+          "adapter": 57,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 718.6915249039066
+        },
+        {
+          "phase": 0,
+          "adapter": 58,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 746.6003413641483
+        },
+        {
+          "phase": 0,
+          "adapter": 59,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 660.0849458206594
+        },
+        {
+          "phase": 0,
+          "adapter": 60,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 689.8714602721739
+        },
+        {
+          "phase": 0,
+          "adapter": 61,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 707.1139559222065
+        },
+        {
+          "phase": 0,
+          "adapter": 62,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 717.5309526795609
+        },
+        {
+          "phase": 0,
+          "adapter": 63,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 755.7082333242579
+        },
+        {
+          "phase": 1,
+          "adapter": 0,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 813.905591383409
+        },
+        {
+          "phase": 1,
+          "adapter": 1,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 744.048870220322
+        },
+        {
+          "phase": 1,
+          "adapter": 2,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 788.6402066758965
+        },
+        {
+          "phase": 1,
+          "adapter": 3,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 797.0341531857339
+        },
+        {
+          "phase": 1,
+          "adapter": 4,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 822.8891002833043
+        },
+        {
+          "phase": 1,
+          "adapter": 5,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 768.4659519070192
+        },
+        {
+          "phase": 1,
+          "adapter": 6,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 799.8703413263793
+        },
+        {
+          "phase": 1,
+          "adapter": 7,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 724.8386701595809
+        },
+        {
+          "phase": 1,
+          "adapter": 8,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 823.8525235173511
+        },
+        {
+          "phase": 1,
+          "adapter": 9,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 766.2393573012378
+        },
+        {
+          "phase": 1,
+          "adapter": 10,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 710.0392273838952
+        },
+        {
+          "phase": 1,
+          "adapter": 11,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 832.2855609154612
+        },
+        {
+          "phase": 1,
+          "adapter": 12,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 783.2309782935336
+        },
+        {
+          "phase": 1,
+          "adapter": 13,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 827.3155670967426
+        },
+        {
+          "phase": 1,
+          "adapter": 14,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 760.9298249903004
+        },
+        {
+          "phase": 1,
+          "adapter": 15,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 725.528402324082
+        },
+        {
+          "phase": 1,
+          "adapter": 16,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 758.811799428313
+        },
+        {
+          "phase": 1,
+          "adapter": 17,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 713.5384811566764
+        },
+        {
+          "phase": 1,
+          "adapter": 18,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 768.291121323764
+        },
+        {
+          "phase": 1,
+          "adapter": 19,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 808.0720613610974
+        },
+        {
+          "phase": 1,
+          "adapter": 20,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 799.7132552485346
+        },
+        {
+          "phase": 1,
+          "adapter": 21,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 795.8567331549275
+        },
+        {
+          "phase": 1,
+          "adapter": 22,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 760.1725157890105
+        },
+        {
+          "phase": 1,
+          "adapter": 23,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 760.9537277846466
+        },
+        {
+          "phase": 1,
+          "adapter": 24,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 761.6002916418875
+        },
+        {
+          "phase": 1,
+          "adapter": 25,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 782.0767579620879
+        },
+        {
+          "phase": 1,
+          "adapter": 26,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 732.0339457912269
+        },
+        {
+          "phase": 1,
+          "adapter": 27,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 841.1039092734209
+        },
+        {
+          "phase": 1,
+          "adapter": 28,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 743.7593800047762
+        },
+        {
+          "phase": 1,
+          "adapter": 29,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 775.8994222134934
+        },
+        {
+          "phase": 1,
+          "adapter": 30,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 749.5110652114381
+        },
+        {
+          "phase": 1,
+          "adapter": 31,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 762.3214381950056
+        },
+        {
+          "phase": 1,
+          "adapter": 32,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 692.3917958063939
+        },
+        {
+          "phase": 1,
+          "adapter": 33,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 689.3322870318007
+        },
+        {
+          "phase": 1,
+          "adapter": 34,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 660.8181437488965
+        },
+        {
+          "phase": 1,
+          "adapter": 35,
+          "rare": false,
+          "requests": 480,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 480,
+          "p95_ttft_ms": 670.9294435163611
+        },
+        {
+          "phase": 1,
+          "adapter": 36,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 709.9278687109982
+        },
+        {
+          "phase": 1,
+          "adapter": 37,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 698.9799614818985
+        },
+        {
+          "phase": 1,
+          "adapter": 38,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 788.6991555590212
+        },
+        {
+          "phase": 1,
+          "adapter": 39,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 793.4429373847524
+        },
+        {
+          "phase": 1,
+          "adapter": 40,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 800.5983733323628
+        },
+        {
+          "phase": 1,
+          "adapter": 41,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 777.046456262753
+        },
+        {
+          "phase": 1,
+          "adapter": 42,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 724.730079682442
+        },
+        {
+          "phase": 1,
+          "adapter": 43,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 796.7206470957317
+        },
+        {
+          "phase": 1,
+          "adapter": 44,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 785.8055645689528
+        },
+        {
+          "phase": 1,
+          "adapter": 45,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 753.5177417991581
+        },
+        {
+          "phase": 1,
+          "adapter": 46,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 778.874684203307
+        },
+        {
+          "phase": 1,
+          "adapter": 47,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 808.9983067140893
+        },
+        {
+          "phase": 1,
+          "adapter": 48,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 788.4691285414083
+        },
+        {
+          "phase": 1,
+          "adapter": 49,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 796.1717387857425
+        },
+        {
+          "phase": 1,
+          "adapter": 50,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 772.5279924471179
+        },
+        {
+          "phase": 1,
+          "adapter": 51,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 731.5843255863147
+        },
+        {
+          "phase": 1,
+          "adapter": 52,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 834.1479653858551
+        },
+        {
+          "phase": 1,
+          "adapter": 53,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 727.9044044758411
+        },
+        {
+          "phase": 1,
+          "adapter": 54,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 809.9861461350447
+        },
+        {
+          "phase": 1,
+          "adapter": 55,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 774.095535000386
+        },
+        {
+          "phase": 1,
+          "adapter": 56,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 795.7268399506138
+        },
+        {
+          "phase": 1,
+          "adapter": 57,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 684.1138159757029
+        },
+        {
+          "phase": 1,
+          "adapter": 58,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 773.5976402946908
+        },
+        {
+          "phase": 1,
+          "adapter": 59,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 718.8531808657135
+        },
+        {
+          "phase": 1,
+          "adapter": 60,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 813.4106964532984
+        },
+        {
+          "phase": 1,
+          "adapter": 61,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 821.9423303194999
+        },
+        {
+          "phase": 1,
+          "adapter": 62,
+          "rare": true,
+          "requests": 21,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 21,
+          "p95_ttft_ms": 773.4038912037504
+        },
+        {
+          "phase": 1,
+          "adapter": 63,
+          "rare": true,
+          "requests": 22,
+          "failed": 0,
+          "incomplete": 0,
+          "completed": 22,
+          "p95_ttft_ms": 757.6997887822763
+        }
+      ]
+    }
+  }
+}
